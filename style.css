@@ -1,0 +1,671 @@
+
+body{
+    margin: 0;
+    padding: 0;
+    background-color: lightgrey;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+}
+
+header{
+    background-color: darkgreen;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1{
+    margin: 10px;
+    text-align: left;
+}
+
+nav{
+    padding: 16px;
+    text-align: right;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+nav a:hover{
+    color: yellow;
+    text-decoration: underline;
+}
+
+main{
+    width: 90%;
+    margin: auto;
+    padding: 20px;
+}
+
+section{
+    background-color: white;
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+h2{
+    color: darkgreen;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+h3{
+    color: darkolivegreen;
+}
+
+article{
+    background-color: whitesmoke;
+    padding: 15px;
+    margin: 15px 0;
+    width: 100%;
+    display: block;
+    vertical-align: top;
+    border-radius: 8px;
+}
+
+article img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+article:hover{
+    box-shadow: 0 4px 10px grey;
+    transition: 0.3s;
+}
+
+aside{
+    background-color: beige;
+    padding: 15px;
+    margin: 15px;
+}
+
+aside li{
+    margin-bottom: 8px;
+}
+
+footer{
+    background-color: darkgreen;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+footer p{
+    margin: 5px;
+}
+
+.thaba{
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+.btn{
+    margin-top: 10px;
+    display: inline-block;
+}
+#theme {
+    display: block;
+    margin: 10px 20px 10px auto;
+}
+
+.btn:hover{
+    transform: scale(1.03);
+    transition: 0.3s;
+}
+
+.carousel img{
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+.carousel-caption{
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 5px;
+}
+
+.carousel-caption h3{
+    color: white;
+}
+
+.accordion-button{
+    background-color: lightgrey;
+    color: darkgreen;
+}
+
+.accordion-button:not(.collapsed){
+    background-color: darkgreen;
+    color: white;
+}
+
+.accordion-body{
+    background-color: whitesmoke;
+}
+
+
+img{
+    max-width: 100%;
+}
+
+@media screen and (max-width: 768px){
+
+    main{
+        width: 95%;
+        padding: 10px;
+    }
+
+    nav a{
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .thaba{
+        height: 350px;
+    }
+    #theme {
+        margin: 10px 10px 10px auto;
+    }
+
+}
+
+@media screen and (max-width: 600px){
+
+    article{
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    section{
+        padding: 12px;
+    }
+    #theme {
+        margin: 10px 10px 10px auto;
+    }
+    header{
+        padding: 10px;
+    }
+
+    header h1{
+        font-size: 25px;
+    }
+
+    nav a{
+        display: block;
+        margin: 10px;
+    }
+
+    .thaba{
+        height: 250px;
+    }
+
+    .carousel img{
+        height: 250px;
+    }
+
+    aside{
+        margin: 5px;
+    }
+
+}
+
+
+body.dark{
+    background-color: #222;
+    color: white;
+}
+
+body.dark section{
+    background-color: #333;
+    color: white;
+}
+
+body.dark article{
+    background-color: #444;
+    color: white;
+}
+
+body.dark h2{
+    color: lightgreen;
+}
+
+body.dark h3{
+    color: lightgreen;
+}
+
+body.dark aside{
+    background-color: #555;
+    color: white;
+}
+
+body.dark footer{
+    background-color: black;
+}
+
+body.dark input{
+    background-color: #444;
+    color: white;
+    border: 1px solid grey;
+
+}
+
+body.dark textarea{
+    background-color: #444;
+    color: white;
+    border: 1px solid grey;
+}
+body.dark select{
+    background-color: #444;
+    color: white;
+    border: 1px solid grey;
+}
+
+section p{
+    line-height: 1.7;
+}
+
+.about img{
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.about p{
+    max-width: 800px;
+    margin: 15px auto;
+    text-align: center;
+}
+
+.history article{
+    max-width: 800px;
+    margin: 15px auto;
+}
+
+.history article img{
+    height: 350px;
+}
+
+.history article h3{
+    text-align: center;
+}
+
+section ul{
+    list-style: none;
+    padding: 0;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+section ul li{
+    background-color: whitesmoke;
+    border-left: 5px solid darkgreen;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+main section:last-of-type{
+    text-align: center;
+}
+
+body.dark section ul li{
+    background-color: #444;
+    color: white;
+    border-left: 5px solid lightgreen;
+}
+main section:first-of-type img{
+    display: block;
+    width: 100%;
+    max-width: 800px;
+    height: 400px;
+    object-fit: cover;
+    margin: 20px auto 0;
+    border-radius: 8px;
+}
+main section:first-of-type p{
+    text-align: center;
+}
+
+/* ==================================
+   DESTINATION PAGE DESIGN
+================================== */
+
+.destination-page main {
+    width: 100%;
+    max-width: 1500px;
+    padding: 0 20px;
+}
+
+/* HERO BANNER */
+
+.destination-hero {
+    min-height: 400px;
+    background:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url("images/Maletsunyane.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+
+    margin-bottom: 30px;
+    border-radius: 10px;
+}
+
+.hero-content {
+    max-width: 750px;
+    padding: 30px;
+}
+
+.destination-hero h2 {
+    color: white;
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.destination-hero p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* SEARCH AREA */
+
+.destination-search {
+    text-align: center;
+    padding: 25px;
+    background-color: #e7eee7;
+    border-radius: 10px;
+}
+
+.destination-search h2 {
+    color: darkgreen;
+}
+
+.search-controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.search-controls input,
+.search-controls select {
+    padding: 12px;
+    border: 1px solid grey;
+    border-radius: 6px;
+    width: 40%;
+    max-width: 350px;
+}
+
+/* DESTINATION CARDS */
+
+.places-section {
+    padding: 35px 10px;
+}
+
+.places-section > h2 {
+    margin-bottom: 30px;
+}
+
+.place-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.place-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.place-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 0;
+}
+
+.place-info {
+    padding: 20px;
+}
+
+.place-info h3 {
+    color: darkgreen;
+    margin-top: 12px;
+}
+
+.place-info p {
+    line-height: 1.6;
+}
+
+.place-tag {
+    background-color: darkgreen;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* ACCOMMODATION */
+
+.stay-section {
+    background-color: #edf2e9;
+    padding: 35px 25px;
+    border-radius: 10px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.stay-intro {
+    margin-bottom: 30px;
+}
+
+.stay-card {
+    background-color: white;
+    padding: 25px;
+    height: 100%;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.stay-card:hover {
+    transform: translateY(-5px);
+}
+
+.stay-card h3 {
+    color: darkgreen;
+}
+
+.stay-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+/* VISIT SECTION */
+
+.visit-section {
+    background-color: darkgreen;
+    color: white;
+    padding: 45px 20px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.visit-section h2 {
+    color: white;
+}
+
+.visit-section p {
+    font-size: 17px;
+}
+
+/* DESTINATION DARK MODE */
+
+body.dark .destination-search,
+body.dark .stay-section {
+    background-color: #333;
+}
+
+body.dark .place-card,
+body.dark .stay-card {
+    background-color: #444;
+    color: white;
+}
+
+body.dark .place-info h3,
+body.dark .stay-card h3 {
+    color: lightgreen;
+}
+
+body.dark .search-controls input,
+body.dark .search-controls select {
+    background-color: #444;
+    color: white;
+    border-color: grey;
+}
+
+body.dark .search-controls input::placeholder {
+    color: white;
+}
+
+/* TABLET */
+
+@media screen and (max-width: 768px) {
+
+    .destination-page main {
+        padding: 0 12px;
+    }
+
+    .destination-hero {
+        min-height: 330px;
+    }
+
+    .destination-hero h2 {
+        font-size: 30px;
+    }
+
+    .destination-hero p {
+        font-size: 16px;
+    }
+
+    .search-controls {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .search-controls input,
+    .search-controls select {
+        width: 90%;
+        max-width: none;
+    }
+
+    .place-card img {
+        height: 210px;
+    }
+
+    .places-section {
+        padding: 25px 5px;
+    }
+}
+
+/* MOBILE */
+
+@media screen and (max-width: 600px) {
+
+    .destination-hero {
+        min-height: 280px;
+    }
+
+    .hero-content {
+        padding: 15px;
+    }
+
+    .destination-hero h2 {
+        font-size: 24px;
+    }
+
+    .destination-hero p {
+        font-size: 14px;
+    }
+
+    .destination-search {
+        padding: 18px 10px;
+    }
+
+    .destination-search h2 {
+        font-size: 21px;
+    }
+
+    .search-controls input,
+    .search-controls select {
+        width: 100%;
+    }
+
+    .place-card img {
+        height: 200px;
+    }
+
+    .place-info {
+        padding: 15px;
+    }
+
+    .place-info h3 {
+        font-size: 19px;
+    }
+
+    .stay-section {
+        padding: 25px 12px;
+    }
+
+    .stay-card {
+        padding: 20px;
+    }
+
+    .visit-section {
+        padding: 30px 15px;
+    }
+
+    .visit-section h2 {
+        font-size: 22px;
+    }
+
+}
+
+/* SMALL PHONES */
+
+@media screen and (max-width: 380px) {
+
+    .destination-hero h2 {
+        font-size: 21px;
+    }
+
+    .place-card img {
+        height: 170px;
+    }
+
+    .place-info {
+        padding: 12px;
+    }
+
+}
